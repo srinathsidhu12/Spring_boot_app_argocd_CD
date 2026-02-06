@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: springboot-app
-          image: srinathsidhu12/springboot-app:8
+          image: srinathsidhu12/springboot-app:9
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
